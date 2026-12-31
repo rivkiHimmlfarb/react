@@ -4,6 +4,8 @@
   width: 100%;
   margin: 0 auto;
   padding: var(--space-6) var(--space-4);
+    background-color: var(--color-surface);
+
 }
 
 .home__hero {
