@@ -1,6 +1,6 @@
 .footer {
   border-top: 1px solid var(--color-border);
-  background-color: var(--color-surface);
+  background: var(--gradient-soft);
   color: var(--color-text-muted);
 }
 

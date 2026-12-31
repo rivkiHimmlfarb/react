@@ -6,12 +6,18 @@
   padding: var(--space-2) var(--space-4);
   border-radius: var(--radius);
   border: 1px solid transparent;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   transition:
+    transform 0.12s ease,
     background-color 0.15s ease,
     border-color 0.15s ease,
-    color 0.15s ease;
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(1px) scale(0.98);
 }
 
 .button:disabled {
@@ -21,12 +27,13 @@
 
 /* ===== גרסאות ===== */
 .button--primary {
-  background-color: var(--color-accent);
+  background: var(--gradient-brand);
   color: var(--color-accent-contrast);
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
 }
 
 .button--primary:hover:not(:disabled) {
-  filter: brightness(0.95);
+  filter: brightness(1.05);
 }
 
 .button--secondary {
@@ -36,14 +43,15 @@
 }
 
 .button--secondary:hover:not(:disabled) {
-  background-color: var(--color-border);
+  background-color: var(--gradient-soft);
+  border-color: var(--color-violet);
 }
 
 .button--ghost {
   background-color: transparent;
-  color: var(--color-accent);
+  color: var(--color-violet);
 }
 
 .button--ghost:hover:not(:disabled) {
-  background-color: var(--color-surface);
+  background-color: var(--gradient-soft);
 }

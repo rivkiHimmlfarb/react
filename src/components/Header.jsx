@@ -7,7 +7,10 @@ function Header() {
   return (
     <header className="header">
       <div className="header__inner">
-        <span className="header__logo">my-app</span>
+        <span className="header__logo">
+          <span className="header__logo-dot" aria-hidden="true" />
+          my-app
+        </span>
         <nav className="header__nav" aria-label="ניווט ראשי">
           <a className="header__link" href="#home">
             בית

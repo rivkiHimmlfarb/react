@@ -14,23 +14,35 @@
   align-items: center;
   gap: var(--space-3);
   text-align: center;
+  padding: var(--space-6) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--gradient-soft);
+  box-shadow: var(--shadow-lg);
+}
+
+.home__badge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border-radius: 999px;
+  background: var(--gradient-brand);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
 }
 
 .home__title {
   font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.15;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .home__subtitle {
   max-width: 42ch;
   color: var(--color-text-muted);
-}
-
-.home__subtitle code {
-  font-family: var(--font-mono);
-  background-color: var(--color-surface);
-  padding: 0 var(--space-1);
-  border-radius: var(--radius);
 }
 
 .home__actions {
@@ -41,6 +53,132 @@
 .home__count {
   font-variant-numeric: tabular-nums;
   font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.home__count strong {
+  color: var(--color-pink);
+  font-size: 1.4rem;
+}
+
+/* ===== כרטיסים ===== */
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.home__card {
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--color-violet);
+}
+
+.home__card--violet {
+  border-top-color: var(--color-violet);
+}
+
+.home__card--pink {
+  border-top-color: var(--color-pink);
+}
+
+.home__card--teal {
+  border-top-color: var(--color-teal);
+}
+
+.home__card h2 {
+  margin-bottom: var(--space-2);
+  font-size: 1.15rem;
+}
+
+.home__card p {
+  color: var(--color-text-muted);
+}
+
+/* ===== בוחר צבע ===== */
+.home__color-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.home__color-row input[type='color'] {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.home__color-preview {
+  flex: 1;
+  height: 2.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  transition: background-color 0.2s ease;
+}
+
+.home__color-row code {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* ===== הערות ===== */
+.home__note-form {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+}
+
+.home__note-form input {
+  flex: 1;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  outline: none;
+}
+
+.home__note-form input:focus {
+  border-color: var(--color-violet);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+.home__empty {
+  font-size: 0.9rem;
+}
+
+.home__notes {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.home__notes li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  background: var(--gradient-soft);
+}
+
+.home__note-remove {
+  border: none;
+  background: transparent;
+  color: var(--color-pink);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .home__about {

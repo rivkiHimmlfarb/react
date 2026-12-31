@@ -1,12 +1,25 @@
 /* ===== משתני עיצוב גלובליים ===== */
 :root {
   /* צבעים */
-  --color-bg: #ffffff;
-  --color-surface: #f5f5f7;
+  --color-bg: #fdfbff;
+  --color-surface: #ffffff;
   --color-text: #1d1d1f;
   --color-text-muted: #6e6e73;
-  --color-border: #e3e3e6;
-  --color-accent: #3742fa;
+  --color-border: #e6e3f0;
+
+  /* פלטת צבעים צבעונית */
+  --color-violet: #7c3aed;
+  --color-pink: #ec4899;
+  --color-orange: #f97316;
+  --color-amber: #f59e0b;
+  --color-teal: #14b8a6;
+  --color-sky: #0ea5e9;
+  --color-lime: #84cc16;
+
+  --gradient-brand: linear-gradient(135deg, #7c3aed 0%, #ec4899 50%, #f97316 100%);
+  --gradient-soft: linear-gradient(135deg, #ede9fe 0%, #fce7f3 50%, #ffedd5 100%);
+
+  --color-accent: #7c3aed;
   --color-accent-contrast: #ffffff;
 
   /* גופנים */
@@ -23,8 +36,10 @@
   --space-6: 3rem;
 
   /* גדלים */
-  --radius: 0.5rem;
+  --radius: 0.75rem;
+  --radius-lg: 1.25rem;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(124, 58, 237, 0.18);
 
   /* טיפוגרפיה */
   font-family: var(--font-sans);
@@ -49,6 +64,11 @@
 
 body {
   min-height: 100svh;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(124, 58, 237, 0.10), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgba(236, 72, 153, 0.10), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(249, 115, 22, 0.10), transparent 45%),
+    var(--color-bg);
 }
 
 img,
